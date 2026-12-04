@@ -11,7 +11,7 @@ A bulb-tester I saw in a video lit its LED only faintly. This project redesigns 
 - A second divider (10 $$\text{k}\Omega$$ / 10 $$\text{k}\Omega$$) sets a 4.5 V threshold on the inverting input (V-), so only one 9 V supply is needed.
 - A working light bulb lowers the photoresistor's resistance (4.4 $$\text{k}\Omega$$ to 1.1 $$\text{k}\Omega$$), so V+ raises from 3 V to 6 V, above the threshold. The output goes high and the LED turns on.
 
-
+![Schematic](schematic/Schem.png)
 
 ## Results 
 
@@ -36,10 +36,10 @@ The small differences come from using an LT1014 in simulation vs. an LM324N on t
 - Breadboard and jumper wires
 
 ## Repository Contents
-- 'report/': full project report (PDF)
-- 'simulation/': LTspice files for both cases
-- 'schematic/': KiCad schematic
-- 'images/': photos
+- 'report/':        full project report (PDF)
+- 'simulation/':    LTspice files for both cases
+- 'schematic/':     KiCad schematic
+- 'images/':        photos
 
 ## How to run simulations
 Open '.asc' files in LTspice and run the operating point analysis.
